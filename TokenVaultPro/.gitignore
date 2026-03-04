@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Hardhat files
+cache/
+artifacts/
+typechain-types/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+coverage.json
+
+# Build
+dist/
+
+# Logs
+*.log
+
+# Lock files (optional - remove if you want to commit them)
+# package-lock.json
